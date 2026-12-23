@@ -42,7 +42,7 @@ I built a multi-agent simulation and fine-tuned Qwen2.5 using GRPO to improve co
 
 | Area | Technologies |
 |---|---|
-| Python & SQL | Python, SQL, TypeScript, NumPy, PostgreSQL, MongoDB |
+| Python & SQL | Python, SQL, NumPy, PostgreSQL, MongoDB |
 | ML & Deep Learning | PyTorch, scikit-learn, TensorFlow, Keras, CNNs, transfer learning, random forests |
 | LLM Applications | Amazon Bedrock, OpenAI API, Hugging Face TRL, LLM fine-tuning, GRPO |
 | Backend & Cloud | Flask, Docker, AWS Lambda, API Gateway, S3, DynamoDB |
